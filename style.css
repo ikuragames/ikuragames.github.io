@@ -37,3 +37,6 @@ hr{border:0;border-top:1px solid var(--line);margin:56px 0}
 @media(max-width:560px){.hero h1{font-size:1.8rem}nav a{margin-left:12px}}
 .card .thumb.img{height:auto;overflow:hidden;background:none}
 .card .thumb.img img{display:block;width:100%;height:auto}
+.hero{display:flex;align-items:center;gap:36px}
+.hero-logo{width:200px;height:200px;border-radius:50%;flex-shrink:0;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+@media(max-width:640px){.hero{flex-direction:column;text-align:center;gap:20px;padding-top:40px}.hero-logo{width:160px;height:160px}}
