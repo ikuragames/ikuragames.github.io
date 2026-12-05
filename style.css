@@ -35,3 +35,5 @@ footer a{color:var(--muted)}
 .langs a{padding:4px 14px;border:1px solid var(--line);border-radius:99px;text-decoration:none;color:var(--muted)}
 hr{border:0;border-top:1px solid var(--line);margin:56px 0}
 @media(max-width:560px){.hero h1{font-size:1.8rem}nav a{margin-left:12px}}
+.card .thumb.img{height:auto;overflow:hidden;background:none}
+.card .thumb.img img{display:block;width:100%;height:auto}
